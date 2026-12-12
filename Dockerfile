@@ -1,4 +1,4 @@
-FROM node:24
+FROM node:26
 
 MAINTAINER Van-Duyet Le <me@duyetdev.com>
 
