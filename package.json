@@ -76,7 +76,7 @@
 		"@vitest/ui": "^5.0.0",
 		"drizzle-kit": "^0.31.0",
 		"jsdoc": "4.0.5",
-		"nodemon": "3.1.14",
+		"nodemon": "3.1.15",
 		"tsx": "^4.7.0",
 		"typescript": "^7.0.0",
 		"uglify-js": "3.19.3",
